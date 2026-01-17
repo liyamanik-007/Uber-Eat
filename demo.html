@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automatic Image Slider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="prevBtn">Previous</button>
+    <div class="slider-container">
+        <div class="image-wrapper">
+            <img src="image1.jpg" alt="Image 1">
+            <img src="image2.jpg" alt="Image 2">
+            <img src="image3.jpg" alt="Image 3">
+            <img src="image4.jpg" alt="Image 4">
+        </div>
+    </div>
+</body>
+</html>
+<style>
+    .slider-container {
+        width: 100%;
+        max-width: 600px;
+        overflow: hidden;
+        margin: auto;
+        border: 2px solid #ddd;
+        border-radius: 10px;
+    }
+
+    .image-wrapper {
+        display: flex;
+        width: 400%;
+        animation: slide 16s infinite;
+
+    }
+
+    .image-wrapper img {
+        width: 100%;
+        flex-shrink: 0;
+    }
+
+    @keyframes slide {
+        0% { transform: translateX(0%); }
+        20% { transform: translateX(0%); }
+        25% { transform: translateX(-100%); }
+        45% { transform: translateX(-100%); }
+        50% { transform: translateX(-200%); }
+        70% { transform: translateX(-200%); }
+        75% { transform: translateX(-300%); }
+        95% { transform: translateX(-300%); }
+        100% { transform: translateX(0%); }
+    }
+</style>
+<script></script>
+    const prevBtn = document.getElementById('prevBtn');
+    prevBtn.addEventListener('click', function() {alert('Previous button clicked!');});
+</script>
+ <div class="slider-container">
+        <div class="image-wrapper">
+            <img src="img1.jpg" alt="Image 1">
+            <img src="img2.jpg" alt="Image 2">
+            <img src="img3.jpg" alt="Image 3">
+            <img src="imd4.jpg" alt="Image 4">
+            <img src="image3.jpg" alt="Image 5">
+            <img src="images.jpeg" alt="Image 6">
+            <img src="images 2.jpeg" alt="Image 7">
+            <img src="img1.jpg" alt="Image 8">
+            <img src="img2.jpg" alt="Image 9">
+            <img src="img3.jpg" alt="Image 10">
+            <img src="imd4.jpg" alt="Image 11">
+            <img src="image3.jpg" alt="Image 12">
+            <img src="images.jpeg" alt="Image 13">
+            <img src="images 2.jpeg" alt="Image 14">
+        </div>
+    </div>
